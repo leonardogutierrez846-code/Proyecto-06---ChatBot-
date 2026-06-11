@@ -1,0 +1,5 @@
+Chroma es una base de datos vectorial utilizada para almacenar embeddings.
+
+En sistemas RAG permite recuperar fragmentos relevantes mediante búsqueda por similitud semántica.
+
+Chroma puede ejecutarse localmente y persistir los vectores en disco.

@@ -1,0 +1,5 @@
+Python es un lenguaje de programación interpretado, de alto nivel y fácil de leer.
+
+Python se utiliza en desarrollo web, ciencia de datos, inteligencia artificial y automatización.
+
+Es uno de los lenguajes más utilizados en el mundo debido a su simplicidad y gran ecosistema de bibliotecas.
